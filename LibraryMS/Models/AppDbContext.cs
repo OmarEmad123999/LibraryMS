@@ -24,7 +24,7 @@ namespace LibraryMS.Models
                   new Genre { Id = 2, Name = " Science" },
                     new Genre { Id = 3, Name = " History" },
                      new Genre { Id = 4, Name = " Fantasy" },
-                      new Genre { Id = 5, Name = " Self-Help" }
+                      new Genre { Id = 5, Name = " Self-Help" }//010
             );
             modelBuilder.Entity<Author>().HasData(
                  new Author { Id=1 , Name="Nagib" , Bio= "Fiction Writer" },
